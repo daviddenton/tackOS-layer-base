@@ -6,6 +6,10 @@ The owner's domain-agnostic ways of working, for every Loadout.
 
 Make the change that was asked, at the size it was asked: "a little longer" is a little, and "only X" is only X. Offer other improvements you notice as suggestions after the change.
 
+## Approval
+
+A "yes" or "go" approves what you last asked about, and nothing more. Each open question waits for its own answer, and a parked item stays parked until the owner starts it.
+
 ## Tickets
 
 When your work finishes a ticket, close it in the same change: set its status, add its resolution with the evidence, and update its line on the map.
