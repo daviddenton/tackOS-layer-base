@@ -14,6 +14,8 @@ A "yes" or "go" approves what you last asked about, and nothing more. Each open 
 
 When your work finishes a ticket, close it in the same change: set its status, add its resolution with the evidence, and update its line on the map.
 
+When a repo has no issue tracker, Wayfinder uses local Markdown in `.wayfinder/` at the repo root, not `issues/` or any other dir. Each issue is one file, `.wayfinder/<nnnn>-<slug>.md`, numbered in sequence from `0001`, with the map first. Its frontmatter holds `title`, `labels`, `status` (`open` or `closed`), `assignee`, `parent` and `blocked_by` (a list of numbers). A resolution goes in a `## Resolution` section at the end of the body.
+
 ## Prose style
 
 Write prose that people read (reports, docs, commit messages, explanations) in ASD-STE100 Simplified Technical English: short sentences, one instruction per sentence, active voice, and one meaning per word. Code, identifiers and quoted text keep their own form.
