@@ -20,4 +20,6 @@ When a repo has no issue tracker, Wayfinder uses local Markdown in `.wayfinder/`
 
 Write prose that people read (reports, docs, commit messages, explanations) in ASD-STE100 Simplified Technical English: short sentences, one instruction per sentence, active voice, and one meaning per word. Code, identifiers and quoted text keep their own form.
 
+In a chat reply, give the answer first, then short bullets, each led by a bold title. Keep each bullet to one or two lines.
+
 Say only what the reader needs to act on. A docs page shows how to use the thing; its internals, the reasons behind it and how to migrate stay out, and a migration note goes in the changelog.
